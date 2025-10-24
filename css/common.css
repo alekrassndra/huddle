@@ -1,0 +1,117 @@
+/* ----- normalize ----- */
+* {
+  box-sizing: border-box;
+}
+
+body,
+h1,
+h2,
+h3,
+h4,
+p,
+ul {
+  margin: 0;
+}
+
+ul {
+  list-style: none;
+}
+
+ul,
+input,
+button {
+  padding: 0;
+}
+
+input,
+button {
+  border: none;
+}
+
+a {
+  text-decoration: none;
+  transition: background-color 0.5s ease;
+}
+
+.social li {
+  line-height: 0;
+}
+
+.social a {
+  line-height: 0;
+  font-size: 0;
+}
+
+input:focus {
+  outline: 0;
+}
+
+/* ----- general ----- */
+header,
+section,
+h1,
+.ready,
+section p {
+  /* margin: 0 auto; */
+}
+
+html {
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 200px;
+}
+
+header, main, section, footer {
+  width: 100%;
+
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 120px;
+}
+
+body,
+input {
+  font-family: 'Open Sans', sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings: 'wdth' 100;
+  text-align: left;
+  color: #00252e;
+}
+
+h1,
+h2 {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  margin-bottom: 26px;
+}
+
+header,
+.pink {
+  text-align: center;
+}
+
+.flex {
+  display: flex;
+}
+
+.header,
+.communities,
+.items {
+  align-items: center;
+}
+
+.bg {
+  background-repeat: no-repeat;
+}

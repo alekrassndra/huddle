@@ -1,0 +1,325 @@
+/* ----- header ----- */
+header {
+  /* max-width: 1300px; */
+  min-height: 196px;
+  justify-content: space-between;
+}
+
+.white {
+  display: inline-block;
+  width: 136px;
+  height: 40px;
+  background-color: #fff;
+  border: 1px solid #ff52c1;
+  box-shadow: 0px 0px 9px rgba(255, 82, 193, 0.218778);
+  border-radius: 20px;
+  padding-top: 9px;
+  font-size: 16px;
+  line-height: 22px;
+  color: #ff52c1;
+}
+
+.white:hover {
+  border: 1px solid #ff8ed7;
+  color: #ff8ed7;
+}
+
+/* ----- hero ----- */
+h1 {
+  font-size: 48px;
+  line-height: 72px;
+}
+
+h1 + p {
+  font-size: 20px;
+  line-height: 30px;
+  max-width: 600px;
+  margin-bottom: 45px;
+}
+
+.pink {
+  width: 400px;
+  height: 80px;
+  display: block;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 30px;
+  color: #ffffff;
+  background-color: #ff52c1;
+  box-shadow: 0px 6px 13px rgba(0, 37, 46, 0.223053);
+  border-radius: 40px;
+  padding-top: 25px;
+  /* margin: 45px auto 120px auto; */
+}
+
+.pink:hover {
+  background-color: #ff8ed7;
+}
+
+section.screen-moskups {
+  background-image: url(../images/screen-mockups.svg);
+  background-position: bottom center;
+  flex-direction: column;
+  align-items: center;
+  width: 1020px;
+  height: 1160px;
+}
+
+/* ----- about us ----- */
+main section:nth-of-type(2) p {
+  font-size: 24px;
+  line-height: 36px;
+  color: #808e9a;
+  text-align: center;
+}
+
+main section:nth-of-type(2) p:nth-of-type(1) {
+  font-weight: 700;
+  font-size: 96px;
+  line-height: 144px;
+  color: #00252e;
+}
+
+section.flex.communities {
+  width: 880px;
+  height: 222px;
+
+}
+
+section.flex.communities article {
+  height: inherit;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+article.icon-communities {
+  background-image: url(../images/icon-communities.svg);
+}
+
+article.icon-messages {
+  background-image: url(../images/icon-messages.svg);
+}
+
+/* ----- general ----- */
+section {
+  /* max-width: 1440px; */
+}
+
+h2 {
+  font-size: 40px;
+  line-height: 60px;
+  max-width: 684px;
+}
+
+h2 + p {
+  font-size: 16px;
+  line-height: 24px;
+  max-width: 520px;
+}
+
+section.ready {
+  height: 182px;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ready h2 {
+  margin-bottom: 0;
+}
+
+.communities {
+  justify-content: space-evenly;
+}
+
+/* ----- general-backgrounds ----- */
+.top-wave,
+.bottom-wave {
+  /* margin: 60px auto; */
+}
+
+.top-wave {
+  background-image: url(../images/illustration-grow-together.svg),
+    url(../images/bg-section-top-wave.svg);
+    background-size: auto, cover;
+  /* height: 842px; */
+  background-position: center right 15%, center center;
+}
+
+.bottom-wave {
+  background-image: url(../images/illustration-your-users.svg),
+    url(../images/bg-section-bottom-wave.svg); 
+    background-size: auto, cover;
+  /* height: 793px; */
+  background-position: center right 10%, center center;
+}
+
+.flowing-conversation {
+  background-image: url(../images/illustration-flowing-conversation.svg);
+  height: 560px;
+  padding-right: 120px;
+  justify-content: flex-end;
+  background-position: center left 10%;
+}
+
+.top-wave,
+.bottom-wave {
+  padding-left: 120px;
+  justify-content: flex-start;
+  height: 1100px;
+}
+
+/* ----- footer ----- */
+footer {
+  height: 842px;
+  background-image: url(../images/bg-section-footer-wave.svg);
+  background-size: cover;
+  justify-content: space-around;
+  padding-top: 280px;
+}
+
+footer p {
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 24px;
+  color: #ffffff;
+  max-width: 340px;
+}
+
+.left,
+.right {
+  flex-direction: column;
+}
+
+/* ----- footer left ----- */
+.logo {
+  filter: drop-shadow(0px 4px 4px rgba(255, 255, 255, 0.25));
+}
+
+footer > article > img {
+  margin-bottom: 25px;
+}
+
+article.flex.footer.left p {
+  margin-bottom: 24px;
+}
+
+div.contacts {
+  flex-direction: column;
+  margin-bottom: 80px;
+  width: 222px;
+  height: 64px;
+  gap: 16px;
+}
+
+div.contacts a {
+  color: #ffffff;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  padding-left: 35px;
+}
+
+div.contacts .phone {
+  background-image: url(../images/icon-phone.svg);
+  background-repeat: no-repeat;
+  background-position: 0 center;
+}
+
+div.contacts .email {
+  background-image: url(../images/icon-email.svg);
+  background-repeat: no-repeat;
+  background-position: 0 center;
+}
+
+/* ----- social ----- */
+ul.flex.footer.social li:nth-child(1) {
+  background-image: url(../images/facebook.svg);
+  background-repeat: no-repeat;
+  background-size: contain;
+  width: 32px;
+  height: 32px;
+  transition: background 0.5s ease;
+}
+
+ul.flex.footer.social li:nth-child(1):hover {
+  background-image: url(../images/facebook-hover.svg);
+}
+
+ul.flex.footer.social li:nth-child(2) {
+  background-image: url(../images/instagram.svg);
+  background-repeat: no-repeat;
+  background-size: contain;
+  width: 32px;
+  height: 32px;
+  transition: background 0.5s ease;
+}
+
+ul.flex.footer.social li:nth-child(2):hover {
+  background-image: url(../images/instagram-hover.svg);
+}
+
+ul.flex.footer.social li:nth-child(3) {
+  background-image: url(../images/twitter.svg);
+  background-repeat: no-repeat;
+  background-size: contain;
+  width: 32px;
+  height: 32px;
+  transition: background 0.5s ease;
+}
+
+ul.flex.footer.social li:nth-child(3):hover {
+  background-image: url(../images/twitter-hover.svg);
+}
+
+.social {
+  column-gap: 24px;
+}
+
+/* ----- footer right ----- */
+footer h2,
+button {
+  font-family: 'Open Sans', sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  font-variation-settings: 'wdth' 100;
+  color: #ffffff;
+}
+
+footer h2 {
+  text-transform: uppercase;
+  margin-bottom: 16px;
+  font-size: 24px;
+  line-height: 36px;
+}
+
+.right p {
+  margin-bottom: 40px;
+}
+
+input {
+  background: #ffffff;
+  border-radius: 6px;
+  width: 320px;
+  height: 48px;
+  padding: 0 16px;
+}
+
+button {
+  background-color: transparent;
+  cursor: pointer;
+  margin-left: 40px;
+  background-color: #ff52c1;
+  border-radius: 5px;
+  width: 160px;
+  height: 48px;
+  font-size: 16px;
+  line-height: 24px;
+  transition: background-color 0.5s ease;
+}
+
+button:hover {
+  background-color: #ff8ed7;
+}
